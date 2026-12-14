@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: kenning-demo
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: node server/index.js
+    healthCheckPath: /api/meta
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DISCERN_MOCK
+        value: "1"

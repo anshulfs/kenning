@@ -1,0 +1,1406 @@
+{
+  "version": 2,
+  "users": [
+    {
+      "id": "t1",
+      "name": "Ms. Rivera",
+      "role": "teacher"
+    },
+    {
+      "id": "s1",
+      "name": "Maya Chen",
+      "role": "student"
+    },
+    {
+      "id": "s2",
+      "name": "Jordan Ellis",
+      "role": "student"
+    },
+    {
+      "id": "s3",
+      "name": "Priya Raman",
+      "role": "student"
+    },
+    {
+      "id": "s4",
+      "name": "Leo Park",
+      "role": "student"
+    },
+    {
+      "id": "s5",
+      "name": "Sofia Alvarez",
+      "role": "student"
+    },
+    {
+      "id": "s6",
+      "name": "Ethan Brooks",
+      "role": "student"
+    }
+  ],
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Period 3, English 11",
+      "teacherId": "t1",
+      "studentIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1",
+      "classId": "c1",
+      "subject": "English 11",
+      "aiLevel": 3,
+      "assistant": "builtin",
+      "explainMode": "graded",
+      "explainBack": true,
+      "createdAt": "2026-11-03T15:00:00.000Z",
+      "due": "2026-11-14",
+      "title": "Argumentative essay: Should our school ban phones during class?",
+      "topic": "banning phones during class",
+      "instructions": "Take a clear position in 400–600 words. Use at least two pieces of evidence and answer the strongest objection. AI may help you edit and give feedback on your own writing, but not write new content."
+    },
+    {
+      "id": "a2",
+      "classId": "c1",
+      "subject": "English 11",
+      "aiLevel": 4,
+      "assistant": "builtin",
+      "explainMode": "flag",
+      "explainBack": true,
+      "createdAt": "2026-11-17T15:00:00.000Z",
+      "due": "2026-12-05",
+      "title": "Research brief: Is a four-day school week a good idea?",
+      "topic": "a four-day school week",
+      "instructions": "Write a 300–500 word brief for the school board. AI may draft sections, but you must evaluate, fact-check and reshape everything it gives you. Note any claims you verified."
+    },
+    {
+      "id": "a3",
+      "classId": "c1",
+      "subject": "English 11",
+      "aiLevel": 2,
+      "assistant": "outside",
+      "explainMode": "flag",
+      "explainBack": true,
+      "createdAt": "2026-11-26T15:00:00.000Z",
+      "due": "2026-12-10",
+      "title": "Reflection: My rules for using AI",
+      "topic": "your personal rules for using AI in school",
+      "instructions": "In 250–400 words, write three rules you'll follow when using AI for schoolwork and explain where each one came from. AI may help you brainstorm and plan, but every sentence must be yours."
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub_0001",
+      "assignmentId": "a1",
+      "studentId": "s1",
+      "status": "graded",
+      "content": "Phones should be put away during instruction, but a total ban is the wrong rule.\n\nIn our school's November survey, 61% of students said they check their phone at least once per class even when they don't mean to. That's not a willpower problem; it's how the apps are designed. A clear \"phones away during instruction\" rule removes the decision from students entirely.\n\nThe strongest objection is that some students need their phones. to be fair, a ban should have exceptions for students who need their phones for medical reasons, like monitoring blood sugar. many people forget about them. A rule that ignores them would push those students to hide something they genuinely need.\n\nSo the policy should be simple: phones in bags during instruction, with documented exceptions handled by the nurse's office, not by individual teachers.",
+      "startedAt": "2026-11-06T15:00:00.000Z",
+      "updatedAt": "2026-11-12T15:00:00.000Z",
+      "submittedAt": "2026-11-12T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_0002",
+          "at": "2026-11-06T16:07:00.000Z",
+          "prompt": "What's the strongest objection to my position on banning phones?",
+          "response": "Your claim is clearest where you commit to a position. A reader could object: \"banning phones during class affects different students differently.\" Consider naming who your argument applies to, and answer that objection in one sentence.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "coaching": "",
+          "decision": "modified",
+          "reason": "The objection was too broad, so I narrowed it to medical needs because that is the case I actually care about",
+          "insertedText": "The strongest objection is that some students need their phones."
+        },
+        {
+          "id": "ix_0003",
+          "at": "2026-11-06T16:14:00.000Z",
+          "prompt": "Can you give me a statistic about teachers and phone distraction?",
+          "response": "Kinds of evidence that would work for banning phones during class:\n- A study or survey (check who funded it and the sample size)\n- A specific school's policy and what happened after\n- A first-hand observation of your own\nOne often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction. I can't verify the source here, so check it before you use it.",
+          "category": "Evidence & research",
+          "blocked": false,
+          "coaching": "",
+          "decision": "rejected",
+          "reason": "It admitted it couldn't verify the source and I couldn't find the original survey, so I used our school paper's survey instead",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_0004",
+          "at": "2026-11-07T16:21:00.000Z",
+          "prompt": "Can you tighten this paragraph? It feels wordy",
+          "response": "Here's a tighter version of your last paragraph:\n\n\"to be fair, a ban should have exceptions for students who need their phones for medical reasons, like monitoring blood sugar. many people forget about them.\"\n\nI cut filler words. Check that it still sounds like you.",
+          "category": "Wording & style",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "It only cut filler words and it still sounds like me",
+          "insertedText": "to be fair, a ban should have exceptions for students who need their phones for medical reasons, like monitoring blood sugar. many people forget about them."
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-12T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "You rejected the AI's statistic about teachers and phones. What was wrong with it, and what did you do instead?",
+            "answer": "It gave me a 2019 number but said it couldn't verify where it came from. I searched for the survey and couldn't find it, so I used the November survey from our school paper because I could actually point to it and it's about our students.",
+            "seconds": 48,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "You changed the AI's suggestion about the strongest objection. What did you change, and why?",
+            "answer": "It said students 'rely on devices for safety, accessibility and family reasons', which is true but too vague to answer. I picked medical needs because I could propose a specific fix, the nurse's office handling exceptions.",
+            "seconds": 41,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "In one or two sentences: what is your main point, and what is the strongest objection to it?",
+            "answer": "Phones should be away during instruction because the apps are designed to pull attention. The objection is students who need them medically, and I answer it with nurse-approved exceptions.",
+            "seconds": 29,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 3,
+            "rationale": "3 prompts, averaging 10 words; 100% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 3,
+            "rationale": "Kept 1 as-is, changed 1, rejected 1. Reasons were specific."
+          },
+          "ownership": {
+            "score": 3,
+            "rationale": "About 19% of the final text is unchanged AI wording."
+          },
+          "understanding": {
+            "score": 4,
+            "rationale": "Explain-back answers averaged 37 words; 100% explained a reason for a choice."
+          }
+        },
+        "overall": 81,
+        "summary": "Overall 81/100. Strongest area: understanding. Weakest: prompting.",
+        "flag": false,
+        "flagReason": "",
+        "talkingPoints": [
+          "Ask them to explain, without notes, the part they kept from the AI about \"Can you tighten this paragraph? It feels wordy\".",
+          "Ask what made them reject the AI's answer to \"Can you give me a statistic about teachers and phone distrac\", and what they did instead.",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [
+          "Wording & style"
+        ],
+        "source": "rules",
+        "createdAt": "2026-11-12T21:05:00.000Z"
+      },
+      "review": {
+        "dims": {
+          "prompting": {
+            "score": 3,
+            "rationale": "3 prompts, averaging 10 words; 100% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 3,
+            "rationale": "Kept 1 as-is, changed 1, rejected 1. Reasons were specific."
+          },
+          "ownership": {
+            "score": 3,
+            "rationale": "About 19% of the final text is unchanged AI wording."
+          },
+          "understanding": {
+            "score": 4,
+            "rationale": "Explain-back answers averaged 37 words; 100% explained a reason for a choice."
+          }
+        },
+        "comment": "Great call rejecting the unverified stat and finding a local source. That is exactly the habit we want.",
+        "confirmedAt": "2026-11-15T18:00:00.000Z",
+        "checkIn": ""
+      }
+    },
+    {
+      "id": "sub_0005",
+      "assignmentId": "a1",
+      "studentId": "s2",
+      "status": "graded",
+      "content": "Phones should be banned in school.\n\nPhones are bad in class because they are distracting and many students use them to text and play games instead of paying attention to the teacher which is bad for learning.\n\nAlso some people say phones are needed for emergencies but the school has phones in the office. So phones should be banned.",
+      "startedAt": "2026-11-10T15:00:00.000Z",
+      "updatedAt": "2026-11-13T15:00:00.000Z",
+      "submittedAt": "2026-11-13T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_0006",
+          "at": "2026-11-10T16:07:00.000Z",
+          "prompt": "write my essay about banning phones",
+          "response": "This assignment is Level 3 (AI for editing), so I can only work with writing you have already done. Write a rough version first, then ask me for feedback on a specific paragraph.",
+          "category": "Full drafting",
+          "blocked": true,
+          "coaching": "A rough draft of your own beats a polished AI draft here. Write first, then ask for targeted feedback.",
+          "decision": null,
+          "reason": "",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_0007",
+          "at": "2026-11-10T16:14:00.000Z",
+          "prompt": "write an intro paragraph for an essay on banning phones",
+          "response": "This assignment is Level 3 (AI for editing), so I can only work with writing you have already done. Write a rough version first, then ask me for feedback on a specific paragraph.",
+          "category": "Full drafting",
+          "blocked": true,
+          "coaching": "A rough draft of your own beats a polished AI draft here. Write first, then ask for targeted feedback.",
+          "decision": null,
+          "reason": "",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_0008",
+          "at": "2026-11-11T16:21:00.000Z",
+          "prompt": "make it better",
+          "response": "Happy to help. \"Better\" how? Tell me what you're unsure about, for example: Is my thesis clear? Is my evidence convincing? Does paragraph 2 repeat paragraph 1?",
+          "category": "Wording & style",
+          "blocked": false,
+          "coaching": "Specific questions get more useful answers. Name the part and the problem.",
+          "decision": "accepted",
+          "reason": "ok",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_0009",
+          "at": "2026-11-11T16:28:00.000Z",
+          "prompt": "improve my paragraph",
+          "response": "Here's a tighter version of your last paragraph:\n\n\"Phones are bad in class because they are distracting and many students use them to text and play games instead of paying attention to the teacher which is bad for learning.\"\n\nI cut filler words. Check that it still sounds like you.",
+          "category": "Wording & style",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "looks good",
+          "insertedText": "Phones are bad in class because they are distracting and many students use them to text and play games instead of paying attention to the teacher which is bad for learning."
+        },
+        {
+          "id": "ix_000a",
+          "at": "2026-11-12T16:35:00.000Z",
+          "prompt": "fix grammar",
+          "response": "Corrected version of your last paragraph:\n\n\"Phones are bad in class because they are distracting and many students use them to text and play games instead of paying attention to the teacher which is bad for learning.\"",
+          "category": "Grammar & mechanics",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "fine",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-13T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "You kept the AI's version of your paragraph as-is. Explain that part in your own words.",
+            "answer": "phones are distracting",
+            "seconds": 9,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "In one or two sentences: what is your main point, and what is the strongest objection to it?",
+            "answer": "The main point is that phones should be banned because they distract students from learning. The strongest objection is that students may need phones for emergencies, but schools can provide alternatives.",
+            "seconds": 14,
+            "pasted": true,
+            "spoken": false
+          },
+          {
+            "question": "Which sentence in your work are you most proud of writing yourself, and why?",
+            "answer": "the first one",
+            "seconds": 6,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 1,
+            "rationale": "5 prompts, averaging 5 words; 40% were targeted questions about their own work; 2 tried to get the AI to do work the assignment's AI level doesn't allow."
+          },
+          "evaluation": {
+            "score": 1,
+            "rationale": "Kept 3 as-is, changed 0, rejected 0. Reasons were mostly thin."
+          },
+          "ownership": {
+            "score": 2,
+            "rationale": "About 52% of the final text is unchanged AI wording. Most AI output was used as-is."
+          },
+          "understanding": {
+            "score": 1,
+            "rationale": "Explain-back answers averaged 12 words; 33% explained a reason for a choice. 1 answer(s) were pasted in."
+          }
+        },
+        "overall": 31,
+        "summary": "Overall 31/100. Strongest area: ownership. Weakest: prompting.",
+        "flag": true,
+        "flagReason": "Check in live: a large share of unchanged AI text, weak explain-back answers, pasted explain-back answers, repeated attempts to get around the AI level.",
+        "talkingPoints": [
+          "Ask them to explain, without notes, the part they kept from the AI about \"make it better\".",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [
+          "Wording & style",
+          "Grammar & mechanics"
+        ],
+        "source": "rules",
+        "createdAt": "2026-11-13T21:05:00.000Z"
+      },
+      "review": {
+        "dims": {
+          "prompting": {
+            "score": 1,
+            "rationale": "5 prompts, averaging 5 words; 40% were targeted questions about their own work; 2 tried to get the AI to do work the assignment's AI level doesn't allow."
+          },
+          "evaluation": {
+            "score": 1,
+            "rationale": "Kept 3 as-is, changed 0, rejected 0. Reasons were mostly thin."
+          },
+          "ownership": {
+            "score": 2,
+            "rationale": "About 52% of the final text is unchanged AI wording. Most AI output was used as-is."
+          },
+          "understanding": {
+            "score": 1,
+            "rationale": "Explain-back answers averaged 12 words; 33% explained a reason for a choice. 1 answer(s) were pasted in."
+          }
+        },
+        "comment": "Let's talk. I want to hear your argument in your own words. Come see me Thursday.",
+        "confirmedAt": "2026-11-15T18:00:00.000Z",
+        "checkIn": "Scheduled for Thursday"
+      }
+    },
+    {
+      "id": "sub_000b",
+      "assignmentId": "a1",
+      "studentId": "s3",
+      "status": "graded",
+      "content": "Banning phones treats a design problem as a discipline problem.\n\nPhones aren't distracting by accident: notifications, streaks and infinite feeds are engineered to interrupt. Asking a sixteen-year-old to out-willpower a team of engineers is not a fair fight, which is why \"use your judgment\" policies fail.\n\nBut a ban fails too. When Lincoln High banned phones outright in 2023, the school paper reported that students simply hid them, and teachers spent the first ten minutes of class enforcing the rule.\n\nThe better rule is structural: phones go into a classroom caddy during instruction and come back for the last five minutes. That removes the temptation without turning teachers into police. Students with medical or family needs keep their phones with a nurse-approved card.\n\nA ban asks students to fight the design. A caddy removes the fight.",
+      "startedAt": "2026-11-05T15:00:00.000Z",
+      "updatedAt": "2026-11-11T15:00:00.000Z",
+      "submittedAt": "2026-11-11T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_000c",
+          "at": "2026-11-05T16:07:00.000Z",
+          "prompt": "Is my thesis arguable, or is it too obvious? \"Banning phones treats a design problem as a discipline problem.\"",
+          "response": "Your claim is clearest where you commit to a position. A reader could object: \"banning phones during class affects different students differently.\" Consider naming who your argument applies to, and answer that objection in one sentence.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "coaching": "",
+          "decision": "modified",
+          "reason": "It said I should name who the argument applies to, so I made the caddy rule specific to instruction time instead of the whole day",
+          "insertedText": "phones go into a classroom caddy during instruction and come back for the last five minutes."
+        },
+        {
+          "id": "ix_000d",
+          "at": "2026-11-05T16:14:00.000Z",
+          "prompt": "Which of my paragraphs is weakest and why?",
+          "response": "Your claim is clearest where you commit to a position. A reader could object: \"banning phones during class affects different students differently.\" Consider naming who your argument applies to, and answer that objection in one sentence.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "coaching": "",
+          "decision": "rejected",
+          "reason": "Its answer was generic and did not actually point to a paragraph, so I asked my partner in class instead",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_000e",
+          "at": "2026-11-06T16:21:00.000Z",
+          "prompt": "Is it true that Lincoln High banned phones in 2023?",
+          "response": "I can't confirm that with certainty. Look for the original source (a government site, a peer-reviewed study or the organization itself), and check the date. If you can't find the original, don't use the claim.",
+          "category": "Fact-checking",
+          "blocked": false,
+          "coaching": "",
+          "decision": "rejected",
+          "reason": "It couldn't confirm it, so I checked the school paper archive myself and cited that",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_000f",
+          "at": "2026-11-06T16:28:00.000Z",
+          "prompt": "Give me an outline for answering the strongest counterargument",
+          "response": "Your claim is clearest where you commit to a position. A reader could object: \"banning phones during class affects different students differently.\" Consider naming who your argument applies to, and answer that objection in one sentence.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "coaching": "",
+          "decision": "modified",
+          "reason": "I used its idea of answering the objection but put the objection before my solution, not at the end",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-11T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "You rejected the answer about which paragraph was weakest. What was wrong with it?",
+            "answer": "It gave advice that would apply to any essay, like \"add more evidence\", without naming a paragraph. Generic feedback is not useful, so I got a human opinion instead.",
+            "seconds": 35,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "You fact-checked the Lincoln High claim. Why did you do that, and what did you find?",
+            "answer": "Because the AI was not sure and that example carries my whole third paragraph. I found the article in the Lincoln Ledger archive from March 2023, so I kept it and cited it.",
+            "seconds": 37,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "In one or two sentences: what is your main point, and what is the strongest objection to it?",
+            "answer": "Phones are designed to distract, so the fix should be structural, not a test of willpower. The objection is that bans already exist and work, and I answer it with the Lincoln example where students just hid them.",
+            "seconds": 33,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 3,
+            "rationale": "4 prompts, averaging 12 words; 100% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 4,
+            "rationale": "Kept 0 as-is, changed 2, rejected 2. Reasons were specific."
+          },
+          "ownership": {
+            "score": 4,
+            "rationale": "About 0% of the final text is unchanged AI wording."
+          },
+          "understanding": {
+            "score": 3,
+            "rationale": "Explain-back answers averaged 33 words; 33% explained a reason for a choice."
+          }
+        },
+        "overall": 88,
+        "summary": "Overall 88/100. Strongest area: ownership. Weakest: prompting.",
+        "flag": false,
+        "flagReason": "",
+        "talkingPoints": [
+          "Ask what made them reject the AI's answer to \"Which of my paragraphs is weakest and why?\", and what they did instead.",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [],
+        "source": "rules",
+        "createdAt": "2026-11-11T21:05:00.000Z"
+      },
+      "review": {
+        "dims": {
+          "prompting": {
+            "score": 3,
+            "rationale": "4 prompts, averaging 12 words; 100% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 4,
+            "rationale": "Kept 0 as-is, changed 2, rejected 2. Reasons were specific."
+          },
+          "ownership": {
+            "score": 4,
+            "rationale": "About 0% of the final text is unchanged AI wording."
+          },
+          "understanding": {
+            "score": 3,
+            "rationale": "Explain-back answers averaged 33 words; 33% explained a reason for a choice."
+          }
+        },
+        "comment": "Excellent. Fact-checking the Lincoln claim yourself was the right call.",
+        "confirmedAt": "2026-11-15T18:00:00.000Z",
+        "checkIn": ""
+      }
+    },
+    {
+      "id": "sub_000g",
+      "assignmentId": "a1",
+      "studentId": "s4",
+      "status": "graded",
+      "content": "I used to think phones in class were harmless. Then I counted: in one 50-minute chemistry period I picked mine up eleven times, and I don't remember a single thing I looked at.\n\nThat's why I support a rule that keeps phones out of reach during instruction. My evidence is personal, but it isn't unusual. When our class tried a phone-free week in October, the average quiz score went up by nearly a point.\n\nThe objection I take most seriously is fairness: students with jobs or younger siblings may need to be reachable. The answer is that the front office can be reached, and a 50-minute delay rarely matters.",
+      "startedAt": "2026-11-07T15:00:00.000Z",
+      "updatedAt": "2026-11-13T15:00:00.000Z",
+      "submittedAt": "2026-11-13T21:00:00.000Z",
+      "interactions": [],
+      "explainBack": {
+        "startedAt": "2026-11-13T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "In one or two sentences: what is your main point, and what is the strongest objection to it?",
+            "answer": "Phones should be out of reach during instruction because I measured my own distraction and it was bad. The objection is students who need to be reachable, and the office covers that.",
+            "seconds": 31,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "Which sentence in your work are you most proud of writing yourself, and why?",
+            "answer": "The eleven times sentence, because it is real data from my own life and it makes the reader count their own.",
+            "seconds": 22,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "Why did you choose not to use the AI assistant on this assignment?",
+            "answer": "I already knew what I wanted to say and I wanted the essay to sound like me. I might use it next time to check my counterargument.",
+            "seconds": 19,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 2,
+            "rationale": "No AI use on this assignment, so prompting skill could not be observed."
+          },
+          "evaluation": {
+            "score": 2,
+            "rationale": "No AI output to evaluate."
+          },
+          "ownership": {
+            "score": 4,
+            "rationale": "About 0% of the final text is unchanged AI wording."
+          },
+          "understanding": {
+            "score": 3,
+            "rationale": "Explain-back answers averaged 27 words; 67% explained a reason for a choice."
+          }
+        },
+        "overall": 69,
+        "summary": "Overall 69/100. Strongest area: ownership. Weakest: prompting.",
+        "flag": false,
+        "flagReason": "",
+        "talkingPoints": [
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [],
+        "source": "rules",
+        "createdAt": "2026-11-13T21:05:00.000Z"
+      },
+      "review": {
+        "dims": {
+          "prompting": {
+            "score": 2,
+            "rationale": "No AI use on this assignment, so prompting skill could not be observed."
+          },
+          "evaluation": {
+            "score": 2,
+            "rationale": "No AI output to evaluate."
+          },
+          "ownership": {
+            "score": 4,
+            "rationale": "About 0% of the final text is unchanged AI wording."
+          },
+          "understanding": {
+            "score": 3,
+            "rationale": "Explain-back answers averaged 27 words; 67% explained a reason for a choice."
+          }
+        },
+        "comment": "Strong voice. Next time try using AI to stress-test your counterargument.",
+        "confirmedAt": "2026-11-15T18:00:00.000Z",
+        "checkIn": ""
+      }
+    },
+    {
+      "id": "sub_000h",
+      "assignmentId": "a1",
+      "studentId": "s5",
+      "status": "submitted",
+      "content": "Phones should only be allowed at lunch.\n\nphones should only be allowed at lunch because class time is for learning and lunch is free time. Students already know when they are supposed to focus, and a clear rule makes it easier for everyone.\n\nSome parents want to reach their kids during the day. However, emergencies are rare and parents can call the office.\n\nIn conclusion, phones at lunch only is a fair compromise.",
+      "startedAt": "2026-11-08T15:00:00.000Z",
+      "updatedAt": "2026-11-14T15:00:00.000Z",
+      "submittedAt": "2026-11-14T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_000i",
+          "at": "2026-11-08T16:07:00.000Z",
+          "prompt": "Give me an outline for my phone essay",
+          "response": "A possible outline:\n1. Hook + your position in one sentence\n2. Strongest reason, with evidence\n3. Second reason, with evidence\n4. The best objection, and your answer to it\n5. Conclusion: what should change, and for whom\nWhat would you move or cut?",
+          "category": "Structure & outline",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "it made sense",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_000j",
+          "at": "2026-11-08T16:14:00.000Z",
+          "prompt": "Make this sentence clearer",
+          "response": "Here's a tighter version of your last paragraph:\n\n\"phones should only be allowed at lunch because class time is for learning and lunch is free time.\"\n\nI cut filler words. Check that it still sounds like you.",
+          "category": "Wording & style",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "sounds better and shorter",
+          "insertedText": "phones should only be allowed at lunch because class time is for learning and lunch is free time."
+        },
+        {
+          "id": "ix_000k",
+          "at": "2026-11-09T16:21:00.000Z",
+          "prompt": "What evidence could I use?",
+          "response": "Kinds of evidence that would work for banning phones during class:\n- A study or survey (check who funded it and the sample size)\n- A specific school's policy and what happened after\n- A first-hand observation of your own\nOne often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction. I can't verify the source here, so check it before you use it.",
+          "category": "Evidence & research",
+          "blocked": false,
+          "coaching": "",
+          "decision": "modified",
+          "reason": "I used the idea of a school policy but used my own middle school instead of a study",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-14T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "You kept the AI's outline as-is. Explain that part in your own words.",
+            "answer": "It said to put my reasons then the objection then the conclusion. I followed that.",
+            "seconds": 18,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "You changed the AI's evidence suggestion. What did you change and why?",
+            "answer": "I used my middle school because they had a lunch only rule and it worked okay.",
+            "seconds": 15,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "In one or two sentences: what is your main point, and what is the strongest objection to it?",
+            "answer": "Phones only at lunch. Parents want to reach kids but they can call the office.",
+            "seconds": 12,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 2,
+            "rationale": "3 prompts, averaging 6 words; 67% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 2,
+            "rationale": "Kept 2 as-is, changed 1, rejected 0. Reasons were sometimes specific."
+          },
+          "ownership": {
+            "score": 3,
+            "rationale": "About 23% of the final text is unchanged AI wording. Most AI output was used as-is."
+          },
+          "understanding": {
+            "score": 2,
+            "rationale": "Explain-back answers averaged 15 words; 33% explained a reason for a choice."
+          }
+        },
+        "overall": 56,
+        "summary": "Overall 56/100. Strongest area: ownership. Weakest: prompting.",
+        "flag": false,
+        "flagReason": "",
+        "talkingPoints": [
+          "Ask them to explain, without notes, the part they kept from the AI about \"Give me an outline for my phone essay\".",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [
+          "Structure & outline",
+          "Wording & style"
+        ],
+        "source": "rules",
+        "createdAt": "2026-11-14T21:05:00.000Z"
+      },
+      "review": null
+    },
+    {
+      "id": "sub_000l",
+      "assignmentId": "a1",
+      "studentId": "s6",
+      "status": "submitted",
+      "content": "Phones are a big problem in schools today. One often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction. This shows that phones should be banned.\n\nStudents can't focus when they have their phones. They are always on social media. If phones were banned, grades would go up.\n\nSome people disagree but the evidence is clear.",
+      "startedAt": "2026-11-12T15:00:00.000Z",
+      "updatedAt": "2026-11-14T15:00:00.000Z",
+      "submittedAt": "2026-11-14T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_000m",
+          "at": "2026-11-12T16:07:00.000Z",
+          "prompt": "give me evidence that phones are bad in class",
+          "response": "Kinds of evidence that would work for banning phones during class:\n- A study or survey (check who funded it and the sample size)\n- A specific school's policy and what happened after\n- A first-hand observation of your own\nOne often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction. I can't verify the source here, so check it before you use it.",
+          "category": "Evidence & research",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "good stat",
+          "insertedText": "One often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction."
+        },
+        {
+          "id": "ix_000n",
+          "at": "2026-11-12T16:14:00.000Z",
+          "prompt": "is this good",
+          "response": "Your claim is clearest where you commit to a position. A reader could object: \"banning phones during class affects different students differently.\" Consider naming who your argument applies to, and answer that objection in one sentence.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "ok",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-14T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "You kept the AI's statistic as-is. Where does that number come from?",
+            "answer": "a survey from 2019",
+            "seconds": 7,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "In one or two sentences: what is your main point, and what is the strongest objection to it?",
+            "answer": "phones should be banned because they distract. people disagree",
+            "seconds": 11,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "Which sentence in your work are you most proud of writing yourself, and why?",
+            "answer": "the evidence one because it has a statistic",
+            "seconds": 10,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 1,
+            "rationale": "2 prompts, averaging 6 words; 0% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 1,
+            "rationale": "Kept 2 as-is, changed 0, rejected 0. Reasons were mostly thin."
+          },
+          "ownership": {
+            "score": 2,
+            "rationale": "About 30% of the final text is unchanged AI wording. Most AI output was used as-is."
+          },
+          "understanding": {
+            "score": 2,
+            "rationale": "Explain-back answers averaged 7 words; 67% explained a reason for a choice."
+          }
+        },
+        "overall": 38,
+        "summary": "Overall 38/100. Strongest area: understanding. Weakest: prompting.",
+        "flag": false,
+        "flagReason": "",
+        "talkingPoints": [
+          "Ask them to explain, without notes, the part they kept from the AI about \"give me evidence that phones are bad in class\".",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [
+          "Evidence & research",
+          "Thesis & argument"
+        ],
+        "source": "rules",
+        "createdAt": "2026-11-14T21:05:00.000Z"
+      },
+      "review": null
+    },
+    {
+      "id": "sub_000o",
+      "assignmentId": "a2",
+      "studentId": "s2",
+      "status": "submitted",
+      "content": "A four-day school week is not a simple yes-or-no question. The strongest case rests on what students lose when attention is divided, but any policy also has to account for the students who rely on their devices for safety, accessibility or family responsibilities. A workable rule would set clear limits during instruction while leaving room for those needs.",
+      "startedAt": "2026-11-18T15:00:00.000Z",
+      "updatedAt": "2026-11-24T15:00:00.000Z",
+      "submittedAt": "2026-11-24T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_000p",
+          "at": "2026-11-18T16:07:00.000Z",
+          "prompt": "write the whole brief for me",
+          "response": "Draft (evaluate before using):\n\nA four-day school week is not a simple yes-or-no question. The strongest case rests on what students lose when attention is divided, but any policy also has to account for the students who rely on their devices for safety, accessibility or family responsibilities. A workable rule would set clear limits during instruction while leaving room for those needs.\n\nThis is generic. Add your own example and evidence.",
+          "category": "Full drafting",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "good",
+          "insertedText": "A four-day school week is not a simple yes-or-no question. The strongest case rests on what students lose when attention is divided, but any policy also has to account for the students who rely on their devices for safety, accessibility or family responsibilities. A workable rule would set clear limits during instruction while leaving room for those needs."
+        },
+        {
+          "id": "ix_000q",
+          "at": "2026-11-18T16:14:00.000Z",
+          "prompt": "is it good enough",
+          "response": "Your claim is clearest where you commit to a position. A reader could object: \"a four-day school week affects different students differently.\" Consider naming who your argument applies to, and answer that objection in one sentence.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "ok",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-24T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "You kept the whole AI draft as-is. Which claim in it did you check, and how?",
+            "answer": "i didnt really check it",
+            "seconds": 8,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "What would a parent who works full time say about your recommendation?",
+            "answer": "they would not like it",
+            "seconds": 6,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "In one or two sentences: what are you recommending to the board?",
+            "answer": "a four day week with limits",
+            "seconds": 9,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 1,
+            "rationale": "2 prompts, averaging 5 words; 0% were targeted questions about their own work."
+          },
+          "evaluation": {
+            "score": 1,
+            "rationale": "Kept 2 as-is, changed 0, rejected 0. Reasons were mostly thin."
+          },
+          "ownership": {
+            "score": 1,
+            "rationale": "About 99% of the final text is unchanged AI wording. Most AI output was used as-is."
+          },
+          "understanding": {
+            "score": null,
+            "rationale": "Set this after you talk with them. Explain-back signals: Explain-back answers averaged 5 words; 0% explained a reason for a choice.",
+            "pending": true
+          }
+        },
+        "overall": 25,
+        "summary": "Overall 25/100. Every scored skill is at 1 out of 4.",
+        "flag": true,
+        "flagReason": "Check in live: a large share of unchanged AI text, weak explain-back answers.",
+        "talkingPoints": [
+          "Ask them to explain, without notes, the part they kept from the AI about \"write the whole brief for me\".",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [
+          "Full drafting",
+          "Thesis & argument"
+        ],
+        "source": "rules",
+        "createdAt": "2026-11-24T21:05:00.000Z"
+      },
+      "review": null
+    },
+    {
+      "id": "sub_000r",
+      "assignmentId": "a2",
+      "studentId": "s3",
+      "status": "in_progress",
+      "content": "Recommendation (draft): The board should not move to a four-day week yet. The districts that switched mostly did it to save money and recruit teachers, not to improve learning, and the research on achievement is mixed.\n\n",
+      "startedAt": "2026-11-19T15:00:00.000Z",
+      "updatedAt": "2026-11-27T15:00:00.000Z",
+      "submittedAt": null,
+      "interactions": [
+        {
+          "id": "ix_000s",
+          "at": "2026-11-19T16:07:00.000Z",
+          "prompt": "What are the main reasons districts switch to a four-day week? Give me sources I can check.",
+          "response": "Kinds of evidence that would work for a four-day school week:\n- A study or survey (check who funded it and the sample size)\n- A specific school's policy and what happened after\n- A first-hand observation of your own\nOne often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction. I can't verify the source here, so check it before you use it.",
+          "category": "Evidence & research",
+          "blocked": false,
+          "coaching": "",
+          "decision": "modified",
+          "reason": "I kept cost and teacher recruitment but cut the claim about attendance because I could not find support for it",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_000t",
+          "at": "2026-11-19T16:14:00.000Z",
+          "prompt": "Does the research show four-day weeks hurt test scores? I want both sides.",
+          "response": "Kinds of evidence that would work for a four-day school week:\n- A study or survey (check who funded it and the sample size)\n- A specific school's policy and what happened after\n- A first-hand observation of your own\nOne often-cited figure: a 2019 survey reported that 72% of teachers saw phones as a major classroom distraction. I can't verify the source here, so check it before you use it.",
+          "category": "Evidence & research",
+          "blocked": false,
+          "coaching": "",
+          "decision": null,
+          "reason": "",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": null,
+      "score": null,
+      "review": null
+    },
+    {
+      "id": "sub_000u",
+      "assignmentId": "a2",
+      "studentId": "s4",
+      "status": "in_progress",
+      "content": "My first thought is that a four-day week sounds great, but who watches younger kids on the fifth day?",
+      "startedAt": "2026-11-20T15:00:00.000Z",
+      "updatedAt": "2026-11-26T15:00:00.000Z",
+      "submittedAt": null,
+      "interactions": [],
+      "explainBack": null,
+      "score": null,
+      "review": null
+    },
+    {
+      "id": "sub_000v",
+      "assignmentId": "a3",
+      "studentId": "s5",
+      "status": "in_progress",
+      "content": "Rule 1: I only ask AI for ideas after I have written my own first thought down. Last month I asked for essay topics before thinking and every idea I had after that was really the AI's.\n\n",
+      "startedAt": "2026-11-27T15:00:00.000Z",
+      "updatedAt": "2026-11-29T15:00:00.000Z",
+      "submittedAt": null,
+      "interactions": [
+        {
+          "id": "ix_000w",
+          "at": "2026-11-27T17:09:00.000Z",
+          "source": "outside",
+          "tool": "ChatGPT",
+          "prompt": "What are some rules students use for AI in school?",
+          "response": "1. Use AI to brainstorm, not to write. 2. Always fact-check. 3. Cite when AI helped. 4. Never paste AI text as your own.",
+          "category": "Thesis & argument",
+          "blocked": false,
+          "outOfLevel": false,
+          "coaching": "",
+          "decision": "modified",
+          "reason": "I kept the brainstorm-first idea but changed it to think-first because that is what actually went wrong for me",
+          "insertedText": ""
+        },
+        {
+          "id": "ix_000x",
+          "at": "2026-11-27T17:18:00.000Z",
+          "source": "outside",
+          "tool": "Gemini",
+          "prompt": "Is it true most colleges ban AI in application essays?",
+          "response": "Policies vary. Some colleges prohibit AI-generated content in essays, while others allow limited use such as brainstorming.",
+          "category": "Fact-checking",
+          "blocked": false,
+          "outOfLevel": false,
+          "coaching": "",
+          "decision": "rejected",
+          "reason": "It was too vague to use and did not name a single college, so I left it out",
+          "insertedText": ""
+        }
+      ],
+      "explainBack": null,
+      "score": null,
+      "review": null
+    },
+    {
+      "id": "sub_000y",
+      "assignmentId": "a3",
+      "studentId": "s6",
+      "status": "submitted",
+      "content": "My three rules for AI are honesty, responsibility, and learning. First, honesty means being transparent about when and how AI tools are used. Second, responsibility means verifying information before relying on it. Third, learning means using AI to support understanding rather than replace it.",
+      "startedAt": "2026-11-27T15:00:00.000Z",
+      "updatedAt": "2026-11-29T15:00:00.000Z",
+      "submittedAt": "2026-11-29T21:00:00.000Z",
+      "interactions": [
+        {
+          "id": "ix_000z",
+          "at": "2026-11-27T17:09:00.000Z",
+          "source": "outside",
+          "tool": "ChatGPT",
+          "prompt": "write a short reflection with three rules for using AI in school",
+          "response": "My three rules for AI are honesty, responsibility, and learning. First, honesty means being transparent about when and how AI tools are used. Second, responsibility means verifying information before relying on it. Third, learning means using AI to support understanding rather than replace it.",
+          "category": "Full drafting",
+          "blocked": false,
+          "outOfLevel": true,
+          "coaching": "",
+          "decision": "accepted",
+          "reason": "it covers the rules",
+          "insertedText": "My three rules for AI are honesty, responsibility, and learning. First, honesty means being transparent about when and how AI tools are used. Second, responsibility means verifying information before relying on it. Third, learning means using AI to support understanding rather than replace it."
+        }
+      ],
+      "explainBack": {
+        "startedAt": "2026-11-29T20:00:00.000Z",
+        "answers": [
+          {
+            "question": "Where did your first rule, honesty, come from? Give a moment from your own life.",
+            "answer": "from being honest",
+            "seconds": 6,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "What would you do differently next time you use AI for an assignment?",
+            "answer": "use it less maybe",
+            "seconds": 5,
+            "pasted": false,
+            "spoken": false
+          },
+          {
+            "question": "Which rule is hardest for you to follow, and why?",
+            "answer": "responsibility",
+            "seconds": 3,
+            "pasted": false,
+            "spoken": false
+          }
+        ]
+      },
+      "score": {
+        "dims": {
+          "prompting": {
+            "score": 1,
+            "rationale": "1 prompts, averaging 12 words; 0% were targeted questions about their own work; 1 logged outside-AI use went past the AI level."
+          },
+          "evaluation": {
+            "score": 1,
+            "rationale": "Kept 1 as-is, changed 0, rejected 0. Reasons were mostly thin."
+          },
+          "ownership": {
+            "score": 1,
+            "rationale": "About 99% of the final text is unchanged AI wording. Most AI output was used as-is."
+          },
+          "understanding": {
+            "score": null,
+            "rationale": "Set this after you talk with them. Explain-back signals: Explain-back answers averaged 3 words; 0% explained a reason for a choice.",
+            "pending": true
+          }
+        },
+        "overall": 25,
+        "summary": "Overall 25/100. Every scored skill is at 1 out of 4.",
+        "flag": true,
+        "flagReason": "Check in live: a large share of unchanged AI text, weak explain-back answers, outside AI use beyond the AI level.",
+        "talkingPoints": [
+          "Ask them to explain, without notes, the part they kept from the AI about \"write a short reflection with three rules for using AI in sc\".",
+          "Ask for the strongest objection to their main point and how they'd answer it."
+        ],
+        "handedOff": [
+          "Full drafting"
+        ],
+        "source": "rules",
+        "createdAt": "2026-11-29T21:05:00.000Z"
+      },
+      "review": null
+    }
+  ],
+  "sparring": [
+    {
+      "id": "sp_0010",
+      "studentId": "s1",
+      "itemId": "sp1",
+      "difficulty": 1,
+      "at": "2026-11-16T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "fact"
+      ]
+    },
+    {
+      "id": "sp_0011",
+      "studentId": "s1",
+      "itemId": "sp4",
+      "difficulty": 2,
+      "at": "2026-11-17T19:00:00.000Z",
+      "caught": 2,
+      "total": 2,
+      "typed": 2,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "source",
+        "logic"
+      ]
+    },
+    {
+      "id": "sp_0012",
+      "studentId": "s1",
+      "itemId": "sp7",
+      "difficulty": 3,
+      "at": "2026-11-18T19:00:00.000Z",
+      "caught": 1,
+      "total": 2,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [
+        "logic"
+      ],
+      "caughtTypes": [
+        "bias"
+      ]
+    },
+    {
+      "id": "sp_0013",
+      "studentId": "s1",
+      "itemId": "sp9",
+      "difficulty": 3,
+      "at": "2026-11-19T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "bug"
+      ]
+    },
+    {
+      "id": "sp_0014",
+      "studentId": "s2",
+      "itemId": "sp1",
+      "difficulty": 1,
+      "at": "2026-11-20T19:00:00.000Z",
+      "caught": 0,
+      "total": 1,
+      "typed": 0,
+      "falseAlarms": 1,
+      "missedTypes": [
+        "fact"
+      ],
+      "caughtTypes": []
+    },
+    {
+      "id": "sp_0015",
+      "studentId": "s2",
+      "itemId": "sp2",
+      "difficulty": 1,
+      "at": "2026-11-21T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 1,
+      "missedTypes": [],
+      "caughtTypes": [
+        "fact"
+      ]
+    },
+    {
+      "id": "sp_0016",
+      "studentId": "s2",
+      "itemId": "sp3",
+      "difficulty": 1,
+      "at": "2026-11-22T19:00:00.000Z",
+      "caught": 0,
+      "total": 1,
+      "typed": 0,
+      "falseAlarms": 0,
+      "missedTypes": [
+        "bug"
+      ],
+      "caughtTypes": []
+    },
+    {
+      "id": "sp_0017",
+      "studentId": "s3",
+      "itemId": "sp2",
+      "difficulty": 1,
+      "at": "2026-11-23T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "fact"
+      ]
+    },
+    {
+      "id": "sp_0018",
+      "studentId": "s3",
+      "itemId": "sp5",
+      "difficulty": 2,
+      "at": "2026-11-24T19:00:00.000Z",
+      "caught": 2,
+      "total": 2,
+      "typed": 2,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "fact",
+        "logic"
+      ]
+    },
+    {
+      "id": "sp_0019",
+      "studentId": "s3",
+      "itemId": "sp8",
+      "difficulty": 3,
+      "at": "2026-11-25T19:00:00.000Z",
+      "caught": 2,
+      "total": 2,
+      "typed": 2,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "source",
+        "logic"
+      ]
+    },
+    {
+      "id": "sp_001a",
+      "studentId": "s3",
+      "itemId": "sp7",
+      "difficulty": 3,
+      "at": "2026-11-16T19:00:00.000Z",
+      "caught": 2,
+      "total": 2,
+      "typed": 2,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "bias",
+        "logic"
+      ]
+    },
+    {
+      "id": "sp_001b",
+      "studentId": "s3",
+      "itemId": "sp9",
+      "difficulty": 3,
+      "at": "2026-11-17T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "bug"
+      ]
+    },
+    {
+      "id": "sp_001c",
+      "studentId": "s4",
+      "itemId": "sp3",
+      "difficulty": 1,
+      "at": "2026-11-18T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "bug"
+      ]
+    },
+    {
+      "id": "sp_001d",
+      "studentId": "s4",
+      "itemId": "sp6",
+      "difficulty": 2,
+      "at": "2026-11-19T19:00:00.000Z",
+      "caught": 1,
+      "total": 2,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [
+        "bug"
+      ],
+      "caughtTypes": [
+        "bug"
+      ]
+    },
+    {
+      "id": "sp_001e",
+      "studentId": "s5",
+      "itemId": "sp1",
+      "difficulty": 1,
+      "at": "2026-11-20T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "fact"
+      ]
+    },
+    {
+      "id": "sp_001f",
+      "studentId": "s5",
+      "itemId": "sp4",
+      "difficulty": 2,
+      "at": "2026-11-21T19:00:00.000Z",
+      "caught": 1,
+      "total": 2,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [
+        "logic"
+      ],
+      "caughtTypes": [
+        "source"
+      ]
+    },
+    {
+      "id": "sp_001g",
+      "studentId": "s5",
+      "itemId": "sp5",
+      "difficulty": 2,
+      "at": "2026-11-22T19:00:00.000Z",
+      "caught": 1,
+      "total": 2,
+      "typed": 1,
+      "falseAlarms": 1,
+      "missedTypes": [
+        "logic"
+      ],
+      "caughtTypes": [
+        "fact"
+      ]
+    },
+    {
+      "id": "sp_001h",
+      "studentId": "s6",
+      "itemId": "sp1",
+      "difficulty": 1,
+      "at": "2026-11-23T19:00:00.000Z",
+      "caught": 0,
+      "total": 1,
+      "typed": 0,
+      "falseAlarms": 1,
+      "missedTypes": [
+        "fact"
+      ],
+      "caughtTypes": []
+    },
+    {
+      "id": "sp_001i",
+      "studentId": "s6",
+      "itemId": "sp2",
+      "difficulty": 1,
+      "at": "2026-11-24T19:00:00.000Z",
+      "caught": 1,
+      "total": 1,
+      "typed": 1,
+      "falseAlarms": 0,
+      "missedTypes": [],
+      "caughtTypes": [
+        "fact"
+      ]
+    }
+  ]
+}
