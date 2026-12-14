@@ -1,9 +1,21 @@
 import { useEffect, useState, useCallback } from 'react';
 import { LEVELS } from './shared.js';
 
+const STATIC = import.meta.env.MODE === 'static';
+let local;
+
 export async function api(path, opts = {}) {
+  const method = opts.method || (opts.body ? 'POST' : 'GET');
+  if (STATIC) {
+    local ??= import('./localApi.js').then((m) => m.handle);
+    const handle = await local;
+    const out = await handle(method, path, opts.body ? JSON.parse(JSON.stringify(opts.body)) : {});
+    const data = out.body === undefined ? {} : JSON.parse(JSON.stringify(out.body));
+    if (out.status >= 400) throw new Error(data.error || `Request failed (${out.status})`);
+    return data;
+  }
   const res = await fetch(`/api${path}`, {
-    method: opts.method || (opts.body ? 'POST' : 'GET'),
+    method,
     headers: opts.body ? { 'Content-Type': 'application/json' } : undefined,
     body: opts.body ? JSON.stringify(opts.body) : undefined,
   });
